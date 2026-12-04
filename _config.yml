@@ -1,7 +1,15 @@
 # 사이트 기본 정보 — 여기만 고치면 모든 페이지에 반영됩니다.
 title: 금속노조 오스템임플란트지회
 short_title: 오스템임플란트지회
-description: 민주노총 전국금속노동조합 오스템임플란트지회 홈페이지. 노조소식, 자료실, 자주 묻는 질문, 가입과 상담 안내.
+description: 오스템임플란트 노동조합(민주노총 전국금속노동조합 오스템임플란트지회) 공식 홈페이지. 노조소식, 교섭소식, 자료실, 자주 묻는 질문, 노조 가입과 상담 안내.
+# 첫 화면 브라우저 제목·검색결과 제목
+home_title: 오스템임플란트 노동조합 | 금속노조 오스템임플란트지회
+# 링크 공유(카카오톡·밴드) 때 보이는 대표 이미지
+og_image: /images/activity/2026-08-25-general-meeting-banner.jpg
+
+# 검색엔진 소유 확인 코드 (Google Search Console / 네이버 서치어드바이저에서 받은 content 값만 붙여넣기)
+google_site_verification: "pWlINFGwewi6fL1dlvovIjWsiewa-V1utvyigs3xDb0"
+naver_site_verification: ""
 lang: ko
 url: "https://osstemunion.github.io"
 baseurl: ""
