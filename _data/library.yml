@@ -61,6 +61,14 @@ categories:
         kind: 이미지
         file: /images/activity/2026-08-25-general-meeting-banner.jpg
 
+  - name: 노동법·교육
+    description: 알아두면 좋은 노동법 강의와 교육 영상
+    items:
+      - title: 기초 노동법 Part1 특강 Q&A (김요한 공인노무사, 금속노조 서울지부)
+        date: 2026-12-04
+        kind: 영상
+        url: https://www.youtube.com/watch?v=UXkjx5ZehuU
+
   - name: 규약·조직
     description: 지회 규칙, 금속노조 규약, 조직 구성
     items:
