@@ -1,0 +1,14 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign latest = site.posts.first.date | default: site.time %}
+{%- for p in site.pages %}{% if p.layout == 'default' and p.noindex != true %}
+  <url><loc>{{ p.url | replace: '/index.html', '/' | absolute_url }}</loc><lastmod>{{ latest | date_to_xmlschema }}</lastmod></url>
+{%- endif %}{% endfor %}
+{%- for post in site.posts %}
+  <url><loc>{{ post.url | absolute_url }}</loc><lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod></url>
+{%- endfor %}
+</urlset>
