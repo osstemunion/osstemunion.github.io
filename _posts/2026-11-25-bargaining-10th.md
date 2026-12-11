@@ -12,4 +12,4 @@ date: 2026-11-25
 
 이번 교섭에서 사측안을 접수했습니다. 앞으로 노조 요구안과 사측안을 놓고 교섭을 이어 갑니다.
 
-지난 교섭 일정은 [단체교섭 진행 현황 (1~9차)](/news/2026-11-18-bargaining-progress.html)에서 볼 수 있습니다. 궁금한 점은 [상담·제보 오픈채팅](https://open.kakao.com/o/s6Eyf6Fi)으로 물어봐 주세요.
+지난 교섭 일정은 [단체교섭 진행 현황](/news/2026-11-18-bargaining-progress.html)에서 볼 수 있습니다. 궁금한 점은 [상담·제보 오픈채팅](https://open.kakao.com/o/s6Eyf6Fi)으로 물어봐 주세요.
